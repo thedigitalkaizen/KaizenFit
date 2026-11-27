@@ -1,0 +1,20 @@
+{
+  "name": "Kaizen Fit Gym",
+  "short_name": "Kaizen Fit",
+  "description": "Personal gym and body tracker. Works offline; data stays on your phone.",
+  "start_url": "./#home",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f4f6",
+  "theme_color": "#f3f4f6",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Start today's workout", "url": "./#train" },
+    { "name": "Weigh in", "url": "./#body" }
+  ]
+}

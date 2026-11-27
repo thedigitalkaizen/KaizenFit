@@ -1,0 +1,6 @@
+{
+  "name": "kaizen-fit-gym",
+  "private": true,
+  "type": "commonjs",
+  "scripts": { "test": "node dev/test.cjs", "start": "node dev/serve.cjs" }
+}
